@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "admin-id-1",
+      "fullname": "Administrator Hệ Thống",
+      "email": "admin@blockchainmedical.vn",
+      "password": "$2b$10$r09Qw9tSu1jJ5LoBasMvNeuz8CPDzJH3jNfhODyo7aVjLnIW7aehO",
+      "role": "admin"
+    },
+    {
+      "id": "doctor-id-1",
+      "fullname": "BS. Nguyễn Minh Hùng",
+      "email": "doctor_hung@blockchainmedical.vn",
+      "password": "$2b$10$tc.CTSTDTwNlQus00LNU9OF52yVK8TbTMCmf8BZ/VvqY3BtPGaEmm",
+      "role": "doctor"
+    },
+    {
+      "id": "patient-id-an",
+      "fullname": "Nguyễn Văn An",
+      "email": "patient_an@blockchainmedical.vn",
+      "password": "$2b$10$0x8.qieQoV7lSWkhAE29iuWSQ014sRKBuQvr0WVCXQb.PFL8HHCbu",
+      "role": "patient"
+    },
+    {
+      "id": "patient-id-binh",
+      "fullname": "Trần Thị Bình",
+      "email": "patient_binh@blockchainmedical.vn",
+      "password": "$2b$10$ejPyOLEl17VXW/CowbMXce.MRoEol7eW12LyIkAYZm0LHwe475Wd2",
+      "role": "patient"
+    }
+  ],
+  "patients": [
+    {
+      "id": "patient-id-an",
+      "fullname": "Nguyễn Văn An",
+      "birthday": "1990-05-15",
+      "gender": "Nam",
+      "address": "123 Đường Lê Lợi, Quận 1, TP. Hồ Chí Minh",
+      "createdAt": "2026-05-01T08:00:00.000Z"
+    },
+    {
+      "id": "patient-id-binh",
+      "fullname": "Trần Thị Bình",
+      "birthday": "1985-08-22",
+      "gender": "Nữ",
+      "address": "456 Đường Nguyễn Huệ, Quận Hoàng Mai, Hà Nội",
+      "createdAt": "2026-05-10T10:30:00.000Z"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": "record-id-1",
+      "patientId": "patient-id-an",
+      "patientName": "Nguyễn Văn An",
+      "diagnosis": "Viêm dạ dày cấp tính, trào ngược thực quản độ A",
+      "prescription": "Esomeprazole 40mg (Uống sáng 1v trước ăn), Gaviscon (Ngày 3 gói sau ăn)",
+      "testResult": "Nội soi dạ dày phát hiện hang vị sung huyết phù nề nhẹ. HP Âm Tính.",
+      "notes": "Tránh ăn đồ cay nóng, chất kích thích, nước có ga. Tái khám sau 2 tuần.",
+      "createdAt": "2026-05-15T09:00:00.000Z",
+      "blockHash": "baf3c0be26e68d9e729251f740843a4a9a03609a2b94b83aff375e98d78d445a",
+      "previousHash": "0a39b27bbb1d6482fb07e5cb053387e1b794e920d3f174914598be71e11b9f12",
+      "blockIndex": 1
+    },
+    {
+      "id": "record-id-2",
+      "patientId": "patient-id-binh",
+      "patientName": "Trần Thị Bình",
+      "diagnosis": "Tăng huyết áp vô căn độ 2, rối loạn lipid máu",
+      "prescription": "Amlodipine 5mg (1 viên uống sáng), Atorvastatin 10mg (1 viên uống tối)",
+      "testResult": "Huyết áp đo tại phòng khám 150/90 mmHg. Cholesterol toàn phần: 6.2 mmol/L.",
+      "notes": "Ăn nhạt, vận động nhẹ nhàng đi bộ 30 phút mỗi ngày. Tái khám theo chế độ định kỳ hằng tháng.",
+      "createdAt": "2026-05-20T14:30:00.000Z",
+      "blockHash": "dda8b04a6ae342997bcdb7f3dbfb8b92085047f459ee2bdd98b24f8ca0104b2f",
+      "previousHash": "baf3c0be26e68d9e729251f740843a4a9a03609a2b94b83aff375e98d78d445a",
+      "blockIndex": 2
+    }
+  ],
+  "blockchain": [
+    {
+      "index": 0,
+      "timestamp": "2026-06-05T17:00:00.000Z",
+      "data": {
+        "recordId": "genesis-id",
+        "patientId": "genesis-patient",
+        "patientName": "Hệ Thống",
+        "diagnosis": "Khởi tạo Blockchain Hệ thống Bệnh án",
+        "prescription": "N/A",
+        "testResult": "N/A",
+        "notes": "Khối nguyên thủy (Genesis Block) - Khởi chạy mạng lưới",
+        "timestamp": "2026-06-05T17:00:00.000Z"
+      },
+      "previousHash": "0",
+      "hash": "0a39b27bbb1d6482fb07e5cb053387e1b794e920d3f174914598be71e11b9f12"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-06-05T17:57:59.632Z",
+      "data": {
+        "recordId": "record-id-1",
+        "patientId": "patient-id-an",
+        "patientName": "Nguyễn Văn An",
+        "diagnosis": "Viêm dạ dày cấp tính, trào ngược thực quản độ A",
+        "prescription": "Esomeprazole 40mg (Uống sáng 1v trước ăn), Gaviscon (Ngày 3 gói sau ăn)",
+        "testResult": "Nội soi dạ dày phát hiện hang vị sung huyết phù nề nhẹ. HP Âm Tính.",
+        "notes": "Tránh ăn đồ cay nóng, chất kích thích, nước có ga. Tái khám sau 2 tuần.",
+        "timestamp": "2026-05-15T09:00:00.000Z"
+      },
+      "previousHash": "0a39b27bbb1d6482fb07e5cb053387e1b794e920d3f174914598be71e11b9f12",
+      "hash": "baf3c0be26e68d9e729251f740843a4a9a03609a2b94b83aff375e98d78d445a"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-06-05T17:57:59.632Z",
+      "data": {
+        "recordId": "record-id-2",
+        "patientId": "patient-id-binh",
+        "patientName": "Trần Thị Bình",
+        "diagnosis": "Tăng huyết áp vô căn độ 2, rối loạn lipid máu",
+        "prescription": "Amlodipine 5mg (1 viên uống sáng), Atorvastatin 10mg (1 viên uống tối)",
+        "testResult": "Huyết áp đo tại phòng khám 150/90 mmHg. Cholesterol toàn phần: 6.2 mmol/L.",
+        "notes": "Ăn nhạt, vận động nhẹ nhàng đi bộ 30 phút mỗi ngày. Tái khám theo chế độ định kỳ hằng tháng.",
+        "timestamp": "2026-05-20T14:30:00.000Z"
+      },
+      "previousHash": "baf3c0be26e68d9e729251f740843a4a9a03609a2b94b83aff375e98d78d445a",
+      "hash": "dda8b04a6ae342997bcdb7f3dbfb8b92085047f459ee2bdd98b24f8ca0104b2f"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Blockchain Medical Records Management",
+  "description": "An advanced, secure, full-stack medical records management system built around local blockchain principles for immutable data integrity auditing, user authentication, and medical dashboard-driven visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
